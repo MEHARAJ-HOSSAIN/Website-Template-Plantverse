@@ -19,7 +19,7 @@
 .container{
     height: 1200px;
     width: 100%;
-    background: linear-gradient(45deg,rgb(161, 255, 161),rgb(25, 190, 25));
+    background: linear-gradient(45deg,rgb(126, 255, 126),rgb(48, 255, 48));
     display: flex;
     flex-direction: column;
     align-items: center;
@@ -107,7 +107,7 @@
     border: 1px solid rgb(0, 94, 0);
     font-weight: 600;
     background: green;
-    color: rgb(28, 203, 28);
+    color: rgb(133, 255, 133);
     box-shadow:0px 0px 5px black;
     word-spacing: 2px;
     cursor: pointer;
@@ -133,7 +133,7 @@
     display: flex;
     justify-content: center;
     flex-direction: column;
-    color: rgb(0, 177, 0);
+    color: rgb(0, 218, 0);
     font-size: 20px;
 }
 .left{
@@ -142,7 +142,7 @@
 }
 .left1{
     text-decoration: none;
-    color:rgb(0, 177, 0);
+    color:rgb(3, 231, 3);
     position: relative;
     top: 10px;
     cursor: pointer;
@@ -166,7 +166,7 @@
 .right{
     margin: 0px 40px 0px 10px;
     font-size: 15px;
-    color: rgb(18, 180, 3);
+    color: rgb(69, 255, 52);
     text-shadow: 0px 0px 5px black;
     line-height: 25px;
     pointer-events: none;
@@ -193,6 +193,7 @@
     border-radius: 8px;
     border: 1px solid black;
     box-shadow: 0px 0px 4px black;
+    transition: .5s;
 }
 .logo{
     margin:30px 0px 20px 0px;
@@ -240,7 +241,7 @@
 }
 .shop{
     font-size: 25px;
-    color: rgb(0, 177, 0);
+    color: rgb(6, 185, 6);
     text-shadow: 0px 0px 5px black;
     text-align: center;
     pointer-events: none;
@@ -248,10 +249,11 @@
 }
 .green3{
     font-size: 15px;
+    color: rgb(26, 229, 26);
 }
 .buylogo{
     font-size: 100px;
-    color: rgb(9, 182, 9);
+    color: rgb(13, 213, 13);
     text-shadow: 0px 0px 3px black;
 }
 .buy:hover,.buylogo:hover{
